@@ -25,12 +25,12 @@ Karışık klasörlerdeki (özellikle `İndirilenler` / `Downloads`) dosyaları 
 1. Bilgisayarınızda **Python 3** yüklü olduğundan emin olun.
 2. Bu repoyu bilgisayarınıza indirin veya klonlayın:
    ```bash
-   git clone [https://github.com/kullanici-adin/dosya-duzenleyici.git](https://github.com/kullanici-adin/dosya-duzenleyici.git)
+   git clone [https://github.com/baran2345/dosya-duzenleyici.git](https://github.com/baran2345/dosya-duzenleyici.git)
    cd dosya-duzenleyici
    ```
 3. Programı çalıştırın:
    ```bash
-   python duzenleyici.py
+   python dosya_duzenleyici.py
    ```
 4. Açılan menüden yapmak istediğiniz işlemi (`1` veya `2`) seçin ve düzenlenecek klasörün tam yolunu yapıştırıp **Enter** tuşuna basın.
 
