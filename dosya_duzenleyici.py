@@ -11,6 +11,22 @@ def uzanti_bul(dosya_adi):
         return uzanti
 
 
+def atlanacak_mi(dosya_adi):
+    sistem_dosyalari = ["desktop.ini", "thumbs.db", ".ds_store"]
+    gecici_uzantilar = [".crdownload", ".part", ".tmp", ".download", ".opdownload"]
+
+    if dosya_adi.lower() in sistem_dosyalari:
+        return True
+
+    if dosya_adi.startswith("~$"):
+        return True
+
+    if uzanti_bul(dosya_adi) in gecici_uzantilar:
+        return True
+
+    return False
+
+
 def hedef_klasor_bul(dosya_adi):
     uzanti = uzanti_bul(dosya_adi)
 
@@ -63,6 +79,9 @@ def klasoru_duzenle(klasor_yolu):
         tam_yol = os.path.join(klasor_yolu, oge)
 
         if os.path.isfile(tam_yol):
+            if atlanacak_mi(oge):
+                continue
+
             hedef_adi = hedef_klasor_bul(oge)
             hedef_klasor_yolu = os.path.join(klasor_yolu, hedef_adi)
 
